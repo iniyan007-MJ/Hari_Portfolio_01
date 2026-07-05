@@ -78,7 +78,7 @@
     },
     {
       "name": "AI/ML Portfolio Website (this site)",
-      "status": "running",
+      "status": "completed",
       "description": "A dependency-light, static portfolio driven entirely by a single JSON content file — no framework, no backend, no rebuild needed to update content.",
       "highlights": [
         "Content-driven architecture: every section renders from data.json.",
